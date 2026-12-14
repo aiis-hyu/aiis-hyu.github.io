@@ -1,6 +1,44 @@
 window.AIIS_CONTENT = {
   "news": [
     {
+      "id": "kiie-2026",
+      "date": "2026-12-03",
+      "category": "event",
+      "title": {
+        "ko": "지예림 학생, 2026 대한산업공학회 추계학술대회 구두 발표",
+        "en": "Yerim Ji presents at the 2026 KIIE Fall Conference"
+      },
+      "body": {
+        "ko": "지예림 학생이 제품 재설계를 위한 부품 병합 최적화 연구를 구두로 발표했습니다. 부품 간 연결 구조를 반영한 유전 알고리즘으로 어떤 부품을 하나로 합칠지 결정하는 방법을 소개했습니다.",
+        "en": "Yerim Ji gave an oral presentation on how a genetic algorithm uses the connections between parts to decide which ones to combine when redesigning a product."
+      },
+      "publicationId": "pub-4-41",
+      "url": "https://youtu.be/hVlhAqcYkrY?si=5n3m4dQ2_yPh0SRR",
+      "urlLabel": {
+        "ko": "발표 영상 보기",
+        "en": "Watch the presentation"
+      }
+    },
+    {
+      "id": "apiems-2026",
+      "date": "2026-12-02",
+      "category": "award",
+      "title": {
+        "ko": "김동민 학생, APIEMS 2026 Best Paper 수상",
+        "en": "Dongmin Kim wins a Best Paper Award at APIEMS 2026"
+      },
+      "body": {
+        "ko": "김동민 학생이 기대 혼동행렬을 활용해 결함 분할 모델의 임계값을 정하는 방법을 구두로 발표했습니다. 이 논문은 학회 Best Paper로 선정되었습니다.",
+        "en": "Dongmin Kim gave an oral presentation on using an expected confusion matrix to select thresholds for defect segmentation models. The paper received a Best Paper Award."
+      },
+      "publicationId": "pub-3-16",
+      "url": "https://youtu.be/OVs9xk7Qu20?si=8gHTj51AgGo9cxRB",
+      "urlLabel": {
+        "ko": "발표 영상 보기",
+        "en": "Watch the presentation"
+      }
+    },
+    {
       "id": "meta-rl",
       "date": "2026-10-01",
       "category": "paper",

@@ -65,6 +65,52 @@ window.AIIS_PUBLICATIONS = [
     }
   },
   {
+    "id": "pub-4-41",
+    "kind": "conference",
+    "scope": "domestic",
+    "year": 2026,
+    "title": "제품 재설계를 위한 부품 병합 최적화: 연결 구조 기반 유전 알고리즘",
+    "authors": "지예림, 오요셉",
+    "venue": "구두 발표, 2026 대한산업공학회 추계학술대회, 부산항국제전시컨벤션센터(BPEX), 2026년 12월 3일.",
+    "en": {
+      "title": "Optimizing Part Consolidation for Product Redesign: A Genetic Algorithm Based on Part Connectivity",
+      "authors": "Yerim Ji, Yosep Oh",
+      "venue": "Oral presentation, 2026 Fall Conference of the Korean Institute of Industrial Engineers (KIIE), BPEX, Busan, Korea, December 3, 2026."
+    },
+    "links": [
+      {
+        "label": "Video",
+        "url": "https://youtu.be/hVlhAqcYkrY?si=5n3m4dQ2_yPh0SRR"
+      }
+    ],
+    "citation": "지예림, 오요셉 (2026). 제품 재설계를 위한 부품 병합 최적화: 연결 구조 기반 유전 알고리즘. 구두 발표, 2026 대한산업공학회 추계학술대회, 부산항국제전시컨벤션센터(BPEX), 2026년 12월 3일.",
+    "source": "https://youtu.be/hVlhAqcYkrY?si=5n3m4dQ2_yPh0SRR",
+    "sourceOrder": 75
+  },
+  {
+    "id": "pub-3-16",
+    "kind": "conference",
+    "scope": "international",
+    "year": 2026,
+    "title": "Expected Confusion Matrix-Based Threshold Selection for Defect Segmentation Models",
+    "authors": "Dongmin Kim, Yosep Oh",
+    "venue": "Oral presentation, 26th Asia-Pacific Industrial Engineering and Management Systems Conference (APIEMS 2026), BPEX, Busan, Korea, December 2, 2026.",
+    "ko": {
+      "authors": "김동민, 오요셉",
+      "venue": "구두 발표, APIEMS 2026, 부산항국제전시컨벤션센터(BPEX), 2026년 12월 2일."
+    },
+    "award": "Best Paper",
+    "links": [
+      {
+        "label": "Video",
+        "url": "https://youtu.be/OVs9xk7Qu20?si=8gHTj51AgGo9cxRB"
+      }
+    ],
+    "citation": "Dongmin Kim, Yosep Oh (2026). Expected Confusion Matrix-Based Threshold Selection for Defect Segmentation Models. Oral presentation, 26th Asia-Pacific Industrial Engineering and Management Systems Conference (APIEMS 2026), BPEX, Busan, Korea, December 2, 2026. [Best Paper]",
+    "source": "https://youtu.be/OVs9xk7Qu20?si=8gHTj51AgGo9cxRB",
+    "sourceOrder": 76
+  },
+  {
     "id": "pub-4-1",
     "kind": "conference",
     "scope": "domestic",
