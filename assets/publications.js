@@ -16,12 +16,12 @@ window.AIIS_PUBLICATIONS = [
     "kind": "working",
     "scope": "international",
     "year": 2026,
-    "status": "submitted",
+    "status": "under_review",
     "title": "Deployment-Time Threshold Selection for Pre-trained Defect Segmentation Models in Manufacturing Inspection Using an Expected Confusion Matrix",
     "authors": "Dongmin Kim, Yosep Oh",
-    "venue": "Quality Engineering (submitted)",
+    "venue": "Machine Vision and Applications (under review)",
     "links": [],
-    "citation": "Dongmin Kim, Yosep Oh, Deployment-Time Threshold Selection for Pre-trained Defect Segmentation Models in Manufacturing Inspection Using an Expected Confusion Matrix, Quality Engineering (submitted)",
+    "citation": "Dongmin Kim, Yosep Oh, Deployment-Time Threshold Selection for Pre-trained Defect Segmentation Models in Manufacturing Inspection Using an Expected Confusion Matrix, Machine Vision and Applications (under review)",
     "sourceOrder": 74
   },
   {
