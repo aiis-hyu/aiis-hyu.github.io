@@ -9,34 +9,78 @@ window.AIIS_CONTENT = {
         "en": "Yerim Ji presents at the 2026 KIIE Fall Conference"
       },
       "body": {
-        "ko": "지예림 학생이 제품 재설계를 위한 부품 병합 최적화 연구를 구두로 발표했습니다. 부품 간 연결 구조를 반영한 유전 알고리즘으로 어떤 부품을 하나로 합칠지 결정하는 방법을 소개했습니다.",
-        "en": "Yerim Ji gave an oral presentation on how a genetic algorithm uses the connections between parts to decide which ones to combine when redesigning a product."
+        "ko": "2026년 12월 3일부터 4일까지 부산항국제전시컨벤션센터(BPEX)에서 대한산업공학회 추계학술대회가 열렸습니다. 지예림 학생은 12월 3일 제품 재설계를 위한 부품 병합 최적화 연구를 구두로 발표했습니다. 부품 간 연결 구조를 분석해 어떤 부품을 하나로 합칠지 결정하는 유전 알고리즘을 소개했습니다.",
+        "en": "The Korean Institute of Industrial Engineers (KIIE) held its Fall Conference on December 3–4, 2026, at the Busan Port International Exhibition & Convention Center (BPEX) in Busan, South Korea. In an oral presentation on December 3, Yerim Ji explained how a genetic algorithm uses connections between parts to identify which ones to combine when redesigning a product."
       },
       "publicationId": "pub-4-41",
       "url": "https://youtu.be/hVlhAqcYkrY?si=5n3m4dQ2_yPh0SRR",
       "urlLabel": {
         "ko": "발표 영상 보기",
         "en": "Watch the presentation"
-      }
+      },
+      "summary": {
+        "ko": "지예림 학생이 부품 간 연결 구조를 분석해 병합할 부품을 찾는 유전 알고리즘을 소개했습니다. 학술대회는 12월 3~4일 부산 BPEX에서 열렸습니다.",
+        "en": "Yerim Ji presented a genetic algorithm for part consolidation at the KIIE Fall Conference, held December 3–4 at BPEX in Busan."
+      },
+      "images": [
+        {
+          "image": "news/kiie-fall-2026-group.jpg",
+          "width": 619,
+          "height": 473,
+          "caption": {
+            "ko": "대한산업공학회 추계학술대회 단체사진",
+            "en": "AIIS Lab at the 2026 KIIE Fall Conference"
+          }
+        },
+        {
+          "image": "news/kiie-fall-2026-yerim-ji.jpg",
+          "width": 805,
+          "height": 522,
+          "position": "100% 50%",
+          "caption": {
+            "ko": "지예림 학생의 부품 병합 최적화 연구 발표",
+            "en": "Yerim Ji presenting on part consolidation"
+          }
+        }
+      ]
     },
     {
       "id": "apiems-2026",
       "date": "2026-12-02",
-      "category": "award",
+      "categories": [
+        "event",
+        "award"
+      ],
       "title": {
         "ko": "김동민 학생, APIEMS 2026 Best Paper 수상",
         "en": "Dongmin Kim wins a Best Paper Award at APIEMS 2026"
       },
+      "summary": {
+        "ko": "김동민 학생이 결함 분할 모델의 임계값 선정 연구로 Best Paper를 수상했습니다. APIEMS 2026은 11월 29일부터 12월 2일까지 부산 BPEX에서 열렸습니다.",
+        "en": "Dongmin Kim won a Best Paper Award for research on defect segmentation at APIEMS 2026, held November 29–December 2 at BPEX in Busan."
+      },
       "body": {
-        "ko": "김동민 학생이 기대 혼동행렬을 활용해 결함 분할 모델의 임계값을 정하는 방법을 구두로 발표했습니다. 이 논문은 학회 Best Paper로 선정되었습니다.",
-        "en": "Dongmin Kim gave an oral presentation on using an expected confusion matrix to select thresholds for defect segmentation models. The paper received a Best Paper Award."
+        "ko": "제26회 Asia-Pacific Industrial Engineering and Management Systems Conference (APIEMS 2026)가 2026년 11월 29일부터 12월 2일까지 부산항국제전시컨벤션센터(BPEX)에서 열렸습니다. 김동민 학생은 12월 2일 기대 혼동행렬을 활용해 결함 분할 모델의 임계값을 정하는 방법을 구두로 발표했습니다. 이 논문은 학회 Best Paper로 선정되었습니다.",
+        "en": "The 26th Asia-Pacific Industrial Engineering and Management Systems Conference (APIEMS 2026) took place from November 29 to December 2, 2026, at the Busan Port International Exhibition & Convention Center (BPEX) in Busan, South Korea. In an oral presentation on December 2, Dongmin Kim explained how to use an expected confusion matrix to select thresholds for defect segmentation models. The paper received a Best Paper Award."
       },
       "publicationId": "pub-3-16",
       "url": "https://youtu.be/OVs9xk7Qu20?si=8gHTj51AgGo9cxRB",
       "urlLabel": {
         "ko": "발표 영상 보기",
         "en": "Watch the presentation"
-      }
+      },
+      "images": [
+        {
+          "image": "news/apiems-2026-dongmin-kim.jpg",
+          "width": 823,
+          "height": 527,
+          "position": "0% 50%",
+          "caption": {
+            "ko": "김동민 학생의 Best Paper 수상 논문 발표",
+            "en": "Dongmin Kim presenting the award-winning paper"
+          }
+        }
+      ]
     },
     {
       "id": "meta-rl",

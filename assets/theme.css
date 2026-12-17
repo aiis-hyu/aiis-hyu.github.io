@@ -278,7 +278,8 @@ html[lang=en] .professor-affiliation .affiliation-university{margin-inline-start
 #main .journal-metrics .impact-factor strong{color:#2867b2;font-size:14px;font-weight:700;}
 #main .journal-metrics .metrics-divider{padding-inline:5px;color:#91a4bb;}
 #main .journal-metrics .metrics-year{font-size:13px;color:#64748b;white-space:nowrap;}
-#main .news-meta{display:flex;flex-direction:column;align-items:flex-start;gap:7px;}
+#main .news-meta{display:flex;flex-wrap:wrap;align-items:center;align-content:flex-start;gap:7px 6px;}
+#main .news-meta time{flex-basis:100%;}
 #main .news-article .news-meta .tag{margin-top:0;}
 .news-paper{margin-top:18px;padding-left:16px;border-left:2px solid #a9c3e3;}
 .news-paper p{margin-top:6px;line-height:1.7;}
