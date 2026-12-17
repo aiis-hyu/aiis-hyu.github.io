@@ -31,10 +31,10 @@ window.AIIS_PUBLICATIONS = [
     "year": 2026,
     "status": "submitted",
     "title": "Reinforcement Learning-Based Neural Combinatorial Optimization for Part Consolidation across Diverse Product Structures",
-    "authors": "Ji, Y. and Oh, Y.*",
+    "authors": "Yerim Ji, Soonjo Kwon, Yosep Oh*",
     "venue": "Journal of Computational Design and Engineering (submitted)",
     "links": [],
-    "citation": "Ji, Y. and Oh, Y.* (2026+). Reinforcement Learning-Based Neural Combinatorial Optimization for Part Consolidation across Diverse Product Structures. Journal of Computational Design and Engineering (submitted)",
+    "citation": "Ji, Y., Kwon, S., and Oh, Y.* (2026+). Reinforcement Learning-Based Neural Combinatorial Optimization for Part Consolidation across Diverse Product Structures. Journal of Computational Design and Engineering (submitted)",
     "source": "https://sites.google.com/view/ha-an/publication",
     "sourceOrder": 0
   },
