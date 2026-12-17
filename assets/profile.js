@@ -339,6 +339,11 @@ window.AIIS_PROFILE = {
   ],
   "honors": [
     [
+      "2026",
+      "Best Paper Award",
+      "26th Asia-Pacific Industrial Engineering and Management Systems Conference (APIEMS 2026)"
+    ],
+    [
       "2020",
       "Best Paper Award",
       "KSME Fall/Spring Online Conference · Korean Society of Mechanical Engineers"
